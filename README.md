@@ -1382,7 +1382,14 @@ Right now specification argument resolver supports only one library -> `Springdo
 
 There are two steps in order to enable support for `Springdoc-openapi` library:
 * Add dependency from `Springdoc-openapi`:
-  * For `specification-arg-resolver 3.0.0` and newer, please use `springdoc-openapi-starter-common` (tested with `2.0.2` version):
+  * For `specification-arg-resolver 4.0.0` and newer (Spring Boot `4.x`), please use `springdoc-openapi-starter-common` `3.x` (tested with `3.0.3` and `3.2.1`):
+    ```xml
+    <dependency>
+        <groupId>org.springdoc</groupId>
+        <artifactId>springdoc-openapi-starter-common</artifactId>
+    </dependency>
+    ```
+  * For `specification-arg-resolver 3.x` (Spring Boot `3.x`), please use `springdoc-openapi-starter-common` `2.x` (tested with `2.0.2` / `2.8.x`):
     ```xml
     <dependency>
         <groupId>org.springdoc</groupId>
