@@ -1,3 +1,7 @@
+v4.2.1
+======
+* Updated optional `springdoc-openapi-starter-common` (and test `springdoc-openapi-starter-webmvc-api`) dependency from `2.8.13` to `3.2.1` (Springdoc `3.x` line for Spring Boot `4.x`)
+
 v4.2.0
 ======
 * Added `description` attribute to `@Spec`. It describes HTTP parameters in the generated OpenAPI documentation. See `Swagger support` in [README.md](README.md).
